@@ -2,30 +2,32 @@
 
 ## Backend
 
-- app
-> - api
-> > - v1 (API endpoints)
-> > - dto (data transfer objects, exchanged via API)
-> - model (machine learning part)
-> - email (email proxy app)
-> - service (logic layer)
-> - repository (persistence layer)
-> > - entity (objects stored in the MongoDB)
-> - dependency (FastAPI dependency injection functions)
-> - enum (global enums for entities and DTOs)
-> - util (useful functions)
-- test (same structure as under app)
+> - **app**
+> > - **api**
+> > > - **v1** (API endpoints)
+> > > - **dto** (data transfer objects, exchanged via API)
+> > - **model** (machine learning part)
+> > - **email** (email proxy app)
+> > > - **main.py** (start EmailProxy)
+> > - **service** (logic layer)
+> > - **repository** (persistence layer)
+> > > - **entity** (objects stored in the MongoDB)
+> > - **dependency** (FastAPI dependency injection functions)
+> > - **enum** (global enums for entities and DTOs)
+> > - **util** (useful functions)
+> > - **main.py** (start API)
+> - **test** (same structure as under app)
 
 ## Frontend
 
-- app
-> - service (Angular services that support the components, e.g. http requests to the backend)
-> - component (Angular components)
-- assets
-- environments
-- index.html
-- main.ts (main app script)
-- styles.css (global styling)
+> - **app**
+> > - **service** (Angular services that support the components, e.g. http requests to the backend)
+> > - **component** (Angular components)
+> - **assets**
+> - **environments**
+> - **index.html**
+> - **main.ts** (main app script)
+> - **styles.css** (global styling)
 
 # Software Architecture
 
