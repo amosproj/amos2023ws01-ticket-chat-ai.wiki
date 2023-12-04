@@ -18,6 +18,15 @@
 
 ## Frontend
 
+- app
+> - service (Angular services that support the components, e.g. http requests to the backend)
+> - component (Angular components)
+- assets
+- environments
+- index.html
+- main.ts (main app script)
+- styles.css (global styling)
+
 # Software Architecture
 
 ## Building Block View
@@ -57,17 +66,13 @@
 
 - TypeScript
 - Angular
-- (Jest, Cypress)
 
 ### Backend
 
 - Python
-- FastAPI
-- OpenAPI & Swagger
-- PyMongo
-- PyTorch
-- NumPy
-- Transformers by Hugging Face
+- FastAPI (OpenAPI & Swagger)
+- PyMongo (MongoDB Community Server)
+- Transformers by HuggingFace (PyTorch, NumPy)
 - PyTest
 
 ## Realization View
