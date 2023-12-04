@@ -33,7 +33,7 @@
 
 ## Building Blocks View
 
-... todo
+![Realization diagram is missing!](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/blob/048904a707070bbcf9658b25db8e8962b8cd81dd/Documentation/software-architecture/images/talktix-architecture-realization-v2.png)
 
 - TalktixChatUI: presents the chat to the user
 - SpeechRecognitionAi: translates audio input into text
