@@ -36,12 +36,11 @@
 ![Components diagram is missing!](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/blob/048904a707070bbcf9658b25db8e8962b8cd81dd/Documentation/software-architecture/images/talktix-architecture-components-v2.png)
 
 - TalktixChatUI: presents the chat to the user
-- SpeechRecognitionAi: translates audio input into text
-- TalktixChatAPI: defines endpoints of the backend
-- EntityRecognitionAi: transforms the chat messages into a ticket
-- ChatStateDB: stores the chat data
-- TicketAPI: accepts tickets and is responsible for their processing
-- EmailServer: manages email communication
+- SpeechRecognitionAI: translates audio input into text
+- TicketAPI: defines endpoints of the backend
+- EntityRecognitionAI: transforms the chat messages into a ticket
+- TicketStateDB: stores the ticket data
+- EmailServer: manages email communication (dev stage: Outlook email server)
 - EmailProxy: opens a chat for received emails and replies via email
 
 ## Realization View
