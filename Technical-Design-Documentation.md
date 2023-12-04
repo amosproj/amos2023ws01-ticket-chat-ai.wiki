@@ -29,13 +29,9 @@
 
 # Software Architecture
 
-## Building Block View
+## Building Blocks View
 
-### Whitebox Overall System
-
-#### Contained Building Blocks
-
-![Building Block View](images/talktix-architecture-components.png)
+... todo
 
 - TalktixChatUI: presents the chat to the user
 - SpeechRecognitionAi: translates audio input into text
@@ -46,19 +42,9 @@
 - EmailServer: manages email communication
 - EmailProxy: opens a chat for received emails and replies via email
 
-#### Important Components with Interfaces
+## Realization View
 
-![Building Block View](images/talktix-architecture-building-blocks.png)
-
-## Runtime View
-
-### Scenario 1: Creating a Ticket via Web App
-
-![Runtime View Web App](images/talktix-architecture-runtime-webapp.png)
-
-### Scenario 2: Creating a Ticket via Email
-
-![Runtime View Email](images/talktix-architecture-runtime-email.png)
+... todo
 
 ## Technology Stack
 
@@ -74,10 +60,6 @@
 - PyMongo (MongoDB Community Server)
 - Transformers by HuggingFace (PyTorch, NumPy)
 - PyTest
-
-## Realization View
-
-![Realization View](images/talktix-architecture-realization.png)
 
 ## Architecture Decisions
 
