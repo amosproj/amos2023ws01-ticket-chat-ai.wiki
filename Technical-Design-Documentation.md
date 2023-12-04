@@ -75,7 +75,3 @@ On the one hand, we decided to use Angular based on TypeScript as our framework 
 ### Database
 
 Chat and ticket data must be stored in a persistent database. We chose MongoDB, a document-based database which stores the data in an object-oriented way, because it's simple to maintain, easy to use and has a higher performance for simple CRUD operations than SQL databases.
-
-### EmailService
-
-Gmail is our email service provider delivering the EmailServer component.
