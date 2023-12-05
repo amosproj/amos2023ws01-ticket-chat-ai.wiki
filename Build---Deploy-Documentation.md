@@ -103,7 +103,7 @@
 
 ## Setup
 
-1. **Install newest Version of Node.js (on Linux)**:
+1. **Install newest Version of Node.js**: go to [nodejs.org](https://nodejs.org/en/learn/getting-started/how-to-install-nodejs) or on Linux:
 
    ```bash
    sudo apt install npm
