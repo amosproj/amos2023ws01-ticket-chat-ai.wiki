@@ -1,5 +1,5 @@
 # Web Application User
-When you visit the TalkTix website, this is the page you are greeted with:
+When you visit the TalkTix website (http://localhost:4200/), this is the page you are greeted with:
 ![Screenshot 2023-12-04 212213](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/assets/94462882/02314205-5db9-4ba9-becc-59370948778d)
 ## Steps to writing your problem:
 1. Write your email address in the email input box.
