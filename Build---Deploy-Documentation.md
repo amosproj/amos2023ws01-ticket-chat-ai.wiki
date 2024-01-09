@@ -2,7 +2,7 @@
 
 ## Initial Setup
 
-1. **Install Podman Desktop**:
+1. **Install Docker Desktop**:
    * Go to [docker.com](https://www.docker.com/get-started/) and download the app
    * Open Docker Desktop
 
