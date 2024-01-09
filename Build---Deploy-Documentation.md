@@ -3,10 +3,8 @@
 ## Initial Setup
 
 1. **Install Podman Desktop**:
-   * Go to [podman.io](https://podman.io) and download the app
-   * Open Podman Desktop and start the Podman Machine (Hint: click the button in the middle)
-   * Navigate to **Settings -> Resources -> Compose** and configure Podman Compose (Hint: simply clicking through the steps)
-   * Optional: Update Podman Desktop and/or Podman to the latest version
+   * Go to [docker.com](https://www.docker.com/get-started/) and download the app
+   * Open Docker Desktop
 
 2. **Download and configure the Project**:
    * Go to [github.com](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/releases) and download the latest release
@@ -23,14 +21,15 @@
 
 1. **Build and start the containers**: open a shell in the project`s root folder (e.g., Terminal, Powershell, Bash, etc.) and execute:
    ```bash
-   sh start_containers.sh
+   docker-compose up
    ```
 
 2. **Use the apps**: go to the [User Documentation](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/wiki/User-Documentation)
 
 3. **Stop the containers and clean up**: open a shell in the project`s root folder (e.g., Terminal, Powershell, Bash, etc.) and execute:
    ```bash
-   sh stop_containers.sh
+   docker-compose down
+   docker image prune -f -a
    ```
 
 # Development
