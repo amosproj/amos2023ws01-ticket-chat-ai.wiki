@@ -19,7 +19,7 @@
 
 ## Build and Run the TalkTix Apps
 
-1. **Build and start the containers**: open a shell in the project`s root folder (e.g., Terminal, Powershell, Bash, etc.) and execute:
+1. **Build and start the containers**: open a terminal/shell (e.g., Terminal, Powershell, Bash, etc.) in the project`s root folder (amos2023ws01-ticket-chat-ai/) and execute (Copy and Paste into terminal and press Enter):
    ```bash
    docker-compose up
    ```
