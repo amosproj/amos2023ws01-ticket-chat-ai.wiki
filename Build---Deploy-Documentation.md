@@ -14,6 +14,7 @@
       ```properties
       TEST_STAGE=prod
       PASSWORD={{correct email password}}
+      SECRET_KEY=Some_random_32byte_key
       MONGODB_URL=mongodb://mongo:27017/
       ```
 
