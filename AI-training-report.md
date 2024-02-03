@@ -1,6 +1,6 @@
 # Introduction
 Our goal was to create a model capable of accurately extracting and formatting information into predefined fields: **title**, **description**, **category**, **service**, **customerPriority**, **priority**, and **requestType**. 
-After evaluating T5, BART, and GPT-2 models, we chose to fine-tune the T5 model due to its versatility and superior performance in various tasks.
+After evaluating **T5**, **BART**, and **GPT-2** models, we chose to fine-tune the T5 model due to its versatility and superior performance in various tasks.
 
 # Preliminary Training
 To estimate the resources and time necessary for training, we conducted an initial training spike. 
@@ -13,13 +13,13 @@ This preliminary phase provided us with essential insights for our project's res
 
 # First Training Strategy 
 After completing the spike, we decided to train the **T5-Large** model (which has 220 million parameters) 
-using a dataset of 100,000 entries to achieve optimal training results. 
-We planned to utilize the Azure ML platform for this purpose. 
-The compute instance (VM) we intended to use on the ML platform is the Standard_NC6s_v3, 
+using a dataset of **100,000** entries to achieve optimal training results. 
+We decided to utilize the Azure ML platform for the training. 
+The compute instance (VM) we decided to use on the ML platform is the Standard_NC6s_v3, 
 equipped with 6 cores, 112 GB RAM, and a 336-GB disk, and it includes **1 NVIDIA Tesla V100 GPU**.
 
-Unfortunately, we did not get access a dataset from our industry partner. 
-Consequently, we opted to train our model using a dataset of 10,000 entries generated with ChatGPT.
+Unfortunately, we did not get access to a dataset from our industry partner. 
+Consequently, we opted to train our model using a dataset of **10,000** entries generated with ChatGPT.
 
 
 # First Training
@@ -49,9 +49,15 @@ The input text served as the **description**. For the fields of **Service**, **R
 # Final training
 With the second strategy, we achieved far better performance compared to the first strategy.
 
-- We trained the RoBERTa-base model to classify the input into the following service values: **SAP ERP**, **Atlassian**, **Adobe**, **Salesforce**, **Reporting**, **Microsoft Power Platform**, **Microsoft SharePoint**, **Snowflake**, and **Microsoft Office**.
-  Our fine tuned model as well as a training evaluation for Service can be found and test on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-service-type-generator-28k
+- We trained the RoBERTa-base model to classify the input into the following **service** values: **SAP ERP**, **Atlassian**, **Adobe**, **Salesforce**, **Reporting**, **Microsoft Power Platform**, **Microsoft SharePoint**, **Snowflake**, and **Microsoft Office**.
+  Our fine tuned model as well as a training evaluation for Service can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-service-type-generator-28k
 
-- We trained the RoBERTa-base model to classify the input into the following customer priority values: **Disruption but can work**, **Disruption cannot work**, **Disruption several cannot work** and **Disruption department cannot work**.
-  Our fine tuned model as a training evaluation
- for customer priority can be found and test on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-customer-priority-type-generator-28k
+- We trained the RoBERTa-base model to classify the input into the following **customer priority** values: **Disruption but can work**, **Disruption cannot work**, **Disruption several cannot work** and **Disruption department cannot work**.
+  Our fine tuned model as well a training evaluation
+ for customer priority can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-customer-priority-type-generator-28k
+
+
+- We trained the RoBERTa-base model to classify the input into the following **request type** values: **Incident** or **Service Request**.
+  Our fine tuned model as well a training evaluation
+ for **request type** can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-request-type
+
