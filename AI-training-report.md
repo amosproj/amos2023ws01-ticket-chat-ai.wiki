@@ -27,10 +27,10 @@ Each of our team members manually created data using ChatGPT. We successfully ge
 The model can be tested at: Hugging Face: https://huggingface.co/TalkTix/t5-ticket-creator
 
 # Second Training
-Unfortunately, the performance of the fine-tuned model was poor due to the small dataset. We then found a dataset of 8,000 entries that fit our task. We used the T5-Large model for this training. The model can be tested on Hugging Face at: https://huggingface.co/TalkTix/t5-ticket-creator
+Unfortunately, the accuracy of the fine-tuned model was poor due to the small dataset. We then found a dataset of 8,000 entries that fit our task. We used the T5-Large model for this training. The model can be tested on Hugging Face at: https://huggingface.co/TalkTix/t5-ticket-creator
 
 # Second Training Strategy 
-Also, the performance of our second training did not meet our requirements. As a result, we decided to change our strategy. 
+Also, the accuracy of after second training did not meet our requirements. As a result, we decided to change our strategy. 
 We chose to use/train a separate model for each ticket field. For this purpose, we switched from **text-generation** training to **text-classification**. 
 We decided to use **RoBERTa-base**, as it is better suited for classification tasks. 
 RoBERTa is specifically optimized for text classification, its architecture is fine-tuned to excel in understanding context and nuances in language. 
@@ -47,7 +47,7 @@ The input text served as the **description**. For the fields of **Service**, **R
 
 
 # Final training
-With the second strategy, we achieved far better performance compared to the first strategy.
+With the second strategy, we achieved far better accuracy compared to the first strategy.
 
 - We trained the RoBERTa-base model to classify the input into the following **service** values: **SAP ERP**, **Atlassian**, **Adobe**, **Salesforce**, **Reporting**, **Microsoft Power Platform**, **Microsoft SharePoint**, **Snowflake**, and **Microsoft Office**.
   Our fine tuned model as well as a training evaluation for Service can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-service-type-generator-28k
@@ -61,3 +61,11 @@ With the second strategy, we achieved far better performance compared to the fir
   Our fine tuned model as well a training evaluation
  for **request type** can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-request-type
 
+- We trained the RoBERTa-base model on 28000 entries to classify the input into the following **priority** values: **Low**, **Medium**, **High** and **Very High**.
+ The accuracy wasn't good enough, so we trained the model again on a dataset of 55,000 entries. Unfortunately, the second model also demonstrated poor performance. This is likely due to a lack of versatility in our training data. The fine tuned models as well a training evaluation for **priority** can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-customer-priority-type-generator-28k and https://huggingface.co/TalkTix/roberta-base-priority-type-generator-55k
+
+- We trained the RoBERTa-base model to classify the input into 164 **category** values. 
+Due to the high number of classes and the small dataset size, we faced challenges in achieving high accuracy.
+So we retrain the RoBERTa-base model to classify the inputo into **Technical Issues**, **Billing & Payment**, **Product Inquiries**, **Account Management**, **Polixy Questions**, **Complaints & Feedback**.
+With view classes the model achieves a really good accuracy. 
+The fine tuned models as well a training evaluation for **category** can be found and tested on Hugging Face at: https://huggingface.co/TalkTix/roberta-base-category-type-generator-43k and https://huggingface.co/TalkTix/roberta-base-category-type-generator-53k
