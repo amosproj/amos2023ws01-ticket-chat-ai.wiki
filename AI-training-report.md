@@ -27,7 +27,7 @@ Each of our team members manually created data using ChatGPT. We successfully ge
 The model can be tested at: Hugging Face: https://huggingface.co/TalkTix/t5-ticket-creator
 
 # Second Training
-Unfortunately, the accuracy of the fine-tuned model was poor due to the small dataset. We then found a dataset of 8,000 entries that fit our task. We used the T5-Large model for this training. The model can be tested on Hugging Face at: https://huggingface.co/TalkTix/t5-ticket-creator
+Unfortunately, the accuracy of the fine-tuned model was poor due to the small dataset. We then found a dataset of 8,000 entries that fit our task. We used the T5-Large model for this training. The model can be tested on Hugging Face at: https://huggingface.co/TalkTix/t5-ticket-creator-8k
 
 # Second Training Strategy 
 Also, the accuracy of after second training did not meet our requirements. As a result, we decided to change our strategy. 
