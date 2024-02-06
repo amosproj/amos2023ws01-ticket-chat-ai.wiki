@@ -33,19 +33,19 @@
 
 ## Building Blocks View
 
-![Components diagram is missing!](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/blob/048904a707070bbcf9658b25db8e8962b8cd81dd/Documentation/software-architecture/images/talktix-architecture-components-v2.png)
+![talktix-architecture-components](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/assets/60758809/5ead428a-6e3a-4297-93d8-8d82bb8c983c)
 
 - **TalktixChatUI**: presents the chat to the user
 - **SpeechRecognitionAI**: translates audio input into text
-- **TicketAPI**: defines endpoints of the backend
-- **EntityRecognitionAI**: transforms the chat messages into a ticket
-- **TicketStateDB**: stores the ticket data
+- **TalktixAPI**: defines endpoints of the backend
+- **TicketGenerationAI**: transforms the chat messages into a ticket
+- **TalktixStateDB**: stores the ticket data
 - **EmailServer**: manages email communication (dev stage: Outlook email server)
 - **EmailProxy**: opens a chat for received emails and replies via email
 
 ## Realization View
 
-![Realization diagram is missing!](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/blob/048904a707070bbcf9658b25db8e8962b8cd81dd/Documentation/software-architecture/images/talktix-architecture-realization-v2.png)
+![talktix-architecture-realization](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/assets/60758809/cd9bff0e-5e64-4a5f-bd27-d6e74fb3d0dc)
 
 ## Technology Stack
 
