@@ -39,7 +39,7 @@
 - **SpeechRecognitionAI**: translates audio input into text
 - **TalktixAPI**: defines endpoints of the backend
 - **TicketGenerationAI**: transforms the chat messages into a ticket
-- **TalktixStateDB**: stores the ticket data
+- **TalktixStateDB**: stores the tickets, users, categories, departments, services and locations in the MongoDB
 - **EmailServer**: manages email communication (dev stage: Outlook email server)
 - **EmailProxy**: opens a chat for received emails and replies via email
 
