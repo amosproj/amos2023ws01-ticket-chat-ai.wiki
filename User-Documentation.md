@@ -35,6 +35,7 @@ When you visit the TalkTix website [localhost:4200](http://localhost:4200/), thi
 
 6. If you pressed "Submit", than you get a confirmation in the chat and an email (if you entered a valid email address)
 ![Bildschirmfoto 2024-02-06 um 13 42 49](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/assets/60758809/31a36b9b-9ad7-4aea-a707-dcdc793f975b)
+![Bildschirmfoto 2024-02-06 um 14 20 51](https://github.com/amosproj/amos2023ws01-ticket-chat-ai/assets/60758809/9d7cfdd0-5eaa-4f57-a1b3-4efcc6468a80)
 
 # Email Service
 
